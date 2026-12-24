@@ -93,15 +93,6 @@ Examples:
 - Displaying appropriate success or error messages.
 - Handling different user actions.
 
-Example:
-
-```python
-if amount > 0:
-    print("Valid expense amount")
-else:
-    print("Please enter a valid amount")
-```
-
 ### 4. File Handling
 
 Python file handling is used to store and retrieve expense information without requiring a database.
@@ -156,8 +147,6 @@ It allows users to interact with the Expense Tracker without directly executing 
 - View previously recorded expenses.
 - View calculated expense totals.
 
-*Note: The exact interface features depend on the implemented application.*
-
 ---
 
 ## Project Structure
@@ -169,11 +158,9 @@ Expense-Tracker/
 │
 ├── app.py                  # Streamlit application entry point
 │
-├── [backend.py]            # Python backend logic
+├── [expense_tracker.py]            # Python backend logic
 │
 ├── [expenses.txt]          # File used to store expense records
-│
-├── requirements.txt        # Project dependencies
 │
 └── README.md               # Project documentation
 ```
@@ -203,40 +190,12 @@ git clone [YOUR_GITHUB_REPOSITORY_URL]
 ```bash
 cd Expense-Tracker
 ```
-
-### Step 3: Create a Virtual Environment
-
-```bash
-python -m venv venv
-```
-
-Activate the virtual environment.
-
-**Windows:**
-
-```bash
-venv\Scripts\activate
-```
-
-** macOS / Linux:**
-
-```bash
-source venv/bin/activate
-```
-
-### Step 4: Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-If you do not have a `requirements.txt` file yet, install Streamlit directly:
+### Step 3: Install Dependencies
 
 ```bash
 pip install streamlit
 ```
-
-### Step 5: Run the Application
+### Step 4: Run the Application
 
 ```bash
 streamlit run app.py
@@ -269,26 +228,6 @@ The project uses the following dependencies:
 |---|---|
 | Python | Core programming language |
 | Streamlit | Interactive web interface |
-
-**requirements.txt**
-
-```text
-streamlit==[YOUR_STREAMLIT_VERSION]
-```
-
-To check your installed Streamlit version:
-
-```bash
-pip show streamlit
-```
-
-To generate a complete dependency list:
-
-```bash
-pip freeze > requirements.txt
-```
-
----
 
 ## Features
 
@@ -338,16 +277,16 @@ Through this project, I explored and implemented:
 
 ## Author
 
-**[YOUR NAME]**
+**Shagun Srivastava**
 
-- GitHub: [YOUR GITHUB PROFILE URL]
-- LinkedIn: [YOUR LINKEDIN PROFILE URL]
+- GitHub: https://github.com/shagun122/Expense_Tracker1
+- LinkedIn: https://www.linkedin.com/in/shagun-srivastava-749973228
 
 ---
 
 ## Project Status
 
-**Status:** [Completed / In Progress]
+**Status:** Completed 
 
 This project was developed as a practical implementation of Python programming fundamentals, with a focus on building a functional application using simple and understandable programming techniques.
 
